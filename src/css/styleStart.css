@@ -1,0 +1,11 @@
+.root{
+-fx-background-color: lightblue;
+	}
+	
+	.label{
+		-fx-font-size: 20px;
+		-fx-font-family: Verdana;
+		-fx-font-weight: bold;
+		-fx-text-align: center;
+	}
+	
